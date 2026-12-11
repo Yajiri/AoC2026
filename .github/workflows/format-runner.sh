@@ -1,4 +1,4 @@
-ame: Python Formatting
+name: Python Formatting
 
 on:
   pull_request:
