@@ -1,0 +1,19 @@
+name: Python Tests
+
+on:
+  push:
+    branches-ignore:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make script executable
+        run: chmod +x run_tests.sh
+
+      - name: Run tests
+        run: ./run_tests.sh
