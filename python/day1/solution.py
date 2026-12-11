@@ -1,6 +1,6 @@
 from pathlib import Path
 
-def sort_file(file):
+def find_largest(file):
     numbers = []
     largest = 0
     second_largest = 0
@@ -67,4 +67,4 @@ def sort_file(file):
 
 if __name__ == "__main__":
     file = Path(__file__).parent.parent / "inputs" / "input1.txt"
-    print(sort_file(file))
+    print(find_largest(file))
