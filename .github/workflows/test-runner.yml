@@ -2,8 +2,8 @@ name: Python Tests
 
 on:
   push:
-    branches-ignore:
-      - main
+    #branches-ignore:
+    #  - main
 
 jobs:
   test:
