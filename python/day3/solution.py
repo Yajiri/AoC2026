@@ -1,10 +1,12 @@
 from pathlib import Path
 
+
 def create_grid(file):
     with open(file, "r") as f:
         grid = [line.strip() for line in f]
 
     return grid
+
 
 def find_squares(file):
     grid = create_grid(file)
@@ -20,11 +22,12 @@ def find_squares(file):
                         distance = i - c
 
                         if r + distance < rows:
-                            if grid[r + distance][c] == "#" and grid[r + distance][i] == "#":
+                            if (
+                                grid[r + distance][c] == "#"
+                                and grid[r + distance][i] == "#"
+                            ):
                                 squares += 1
     return squares
-
-
 
 
 if __name__ == "__main__":

@@ -11,8 +11,8 @@ class TestExample(unittest.TestCase):
         print(find_squares(file))
 
     # def test_answer2(self):
-        # self.assertEqual(find_max(file), 5911, "This answer is wrong")
-        # print(find_max(file))
+    # self.assertEqual(find_max(file), 5911, "This answer is wrong")
+    # print(find_max(file))
 
 
 if __name__ == "__main__":
